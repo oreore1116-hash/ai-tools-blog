@@ -1,0 +1,22 @@
+---
+import type { MarkdownHeading } from 'astro';
+interface Props { headings: MarkdownHeading[] }
+const h2s: { h: MarkdownHeading; children: MarkdownHeading[] }[] = [];
+for (const h of Astro.props.headings) {
+  if (h.depth === 2) h2s.push({ h, children: [] });
+  else if (h.depth === 3 && h2s.length) h2s[h2s.length - 1].children.push(h);
+}
+---
+{h2s.length >= 2 && (
+  <details class="toc" open>
+    <summary>目次</summary>
+    <ol>
+      {h2s.map(({ h, children }) => (
+        <li>
+          <a href={`#${h.slug}`}>{h.text}</a>
+          {children.length > 0 && <ol>{children.map((c) => <li><a href={`#${c.slug}`}>{c.text}</a></li>)}</ol>}
+        </li>
+      ))}
+    </ol>
+  </details>
+)}

@@ -1,0 +1,12 @@
+---
+// .astro ファイル内でアフィリエイトリンクを貼るためのコンポーネント。
+// Markdown記事内では [テキスト](aff:ツールID) と書くだけで同じ処理が行われます。
+import { getEntry } from 'astro:content';
+import { resolveAffiliate } from '../lib/affiliates.mjs';
+interface Props { id: string; class?: string }
+const { id, class: className } = Astro.props;
+const aff = await getEntry('affiliates', id);
+if (!aff) throw new Error(`[affiliate] 未登録のツールID: ${id}`);
+const { href, rel, pixel, isAd } = resolveAffiliate(aff.data);
+---
+<a href={href} rel={rel} target="_blank" class={className} data-aff={id}><slot>{aff.data.name}</slot></a>{isAd && pixel && <img src={pixel} width="1" height="1" alt="" loading="lazy" style="border:0" />}

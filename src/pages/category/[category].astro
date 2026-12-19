@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import PostCard from '../../components/PostCard.astro';
+import { CATEGORIES, CATEGORY_IDS, type CategoryId } from '../../site.config';
+import { getPublishedPosts, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  return CATEGORY_IDS.map((category) => ({
+    params: { category },
+    props: { posts: posts.filter((p) => p.data.category === category) },
+  }));
+}
+interface Props { posts: Post[] }
+const category = Astro.params.category as CategoryId;
+const cat = CATEGORIES[category];
+const { posts } = Astro.props;
+---
+<BaseLayout title={`${cat.label}の記事一覧`} description={cat.description} noindex={posts.length === 0}>
+  <div class="container">
+    <Breadcrumb items={[{ name: 'ホーム', href: '/' }, { name: cat.label }]} />
+    <h1>{cat.label}</h1>
+    <p>{cat.description}</p>
+    {posts.length ? <ul class="post-grid">{posts.map((p) => <PostCard post={p} />)}</ul> : <p>このカテゴリの記事は準備中です。</p>}
+  </div>
+</BaseLayout>

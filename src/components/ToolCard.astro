@@ -1,0 +1,15 @@
+---
+import { getEntry } from 'astro:content';
+import AffiliateLink from './AffiliateLink.astro';
+import { resolveAffiliate } from '../lib/affiliates.mjs';
+interface Props { id: string }
+const aff = await getEntry('affiliates', Astro.props.id);
+if (!aff) throw new Error(`[affiliate] 未登録のツールID: ${Astro.props.id}`);
+const { isAd } = resolveAffiliate(aff.data);
+---
+<div class="tool-card">
+  <h3>{aff.data.name}</h3>
+  <div class="vendor">提供：{aff.data.vendor}</div>
+  <AffiliateLink id={aff.id} class="btn-cta">{aff.data.name}の公式サイトを見る</AffiliateLink>
+  {isAd && <span class="pr-label">PR</span>}
+</div>
