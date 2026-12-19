@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-日本語のAI・SaaSツール紹介アフィリエイトブログ（Astro 静的サイト、Cloudflare Pagesで配信）。
+日本語のAI・SaaSツール紹介アフィリエイトブログ（Astro 静的サイト、Cloudflare Workersの静的アセットで配信。設定は wrangler.jsonc）。
 
 ## コマンド
 
@@ -20,6 +20,6 @@
 
 ## 運用ルール
 
-- 記事追加・リライトはPRで行い、マージ＝公開（Cloudflare Pagesが main を自動デプロイ）
+- 記事追加・リライトはPRで行い、マージ＝公開（Cloudflare Workers Builds が main を自動デプロイ）
 - 記事を書くときは事実確認の出典を `sources` に残し、`generatedBy: claude` を付ける
 - 広告表記（PR）・誇大表現の禁止など `docs/ARTICLE_GUIDE.md` の「守るべきルール」は必ず守る
