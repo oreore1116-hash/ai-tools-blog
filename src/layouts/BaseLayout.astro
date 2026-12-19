@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import SEO from '../components/SEO.astro';
+import { SITE, CATEGORIES } from '../site.config';
+
+type SEOProps = import('astro/types').ComponentProps<typeof SEO>;
+type Props = SEOProps;
+
+const props = Astro.props;
+const year = new Date().getFullYear();
+const websiteLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: Astro.site?.toString(),
+  inLanguage: SITE.lang,
+};
+const jsonLd = Astro.url.pathname === '/' ? [websiteLd, ...(props.jsonLd ?? [])] : props.jsonLd;
+---
+<!doctype html>
+<html lang={SITE.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <SEO {...props} jsonLd={jsonLd} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="site-logo" href="/">AIツール<span>ラボ</span></a>
+        <nav class="site-nav" aria-label="カテゴリ">
+          {Object.entries(CATEGORIES).map(([id, c]) => <a href={`/category/${id}/`}>{c.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <nav aria-label="サイト情報">
+          <a href="/about/">運営者情報</a>
+          <a href="/disclaimer/">免責事項・広告について</a>
+          <a href="/privacy/">プライバシーポリシー</a>
+          <a href="/contact/">お問い合わせ</a>
+          <a href="/rss.xml">RSS</a>
+        </nav>
+        <p>当サイトはアフィリエイトプログラムを利用して商品・サービスを紹介しています。</p>
+        <small>© {year} {SITE.name}</small>
+      </div>
+    </footer>
+  </body>
+</html>

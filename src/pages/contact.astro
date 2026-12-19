@@ -1,0 +1,17 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE } from '../site.config';
+---
+<PageLayout title="お問い合わせ" description={`${SITE.name}へのお問い合わせはこちらのページからお願いします。`}>
+  <p>{SITE.name}へのご意見・ご感想、記事内容の誤りのご指摘、取材・掲載のご依頼などは、以下のフォームよりお気軽にご連絡ください。</p>
+  {SITE.contactFormUrl ? (
+    <p><a class="btn-cta" href={SITE.contactFormUrl} target="_blank" rel="noopener">お問い合わせフォームを開く</a></p>
+  ) : (
+    <p><strong>お問い合わせフォームは現在準備中です。</strong></p>
+  )}
+  <ul>
+    <li>内容を確認のうえ、通常3営業日以内にご返信いたします。</li>
+    <li>内容によってはご返信できない場合や、お時間をいただく場合があります。</li>
+    <li>ご入力いただいた個人情報は<a href="/privacy/">プライバシーポリシー</a>に基づき適切に管理します。</li>
+  </ul>
+</PageLayout>

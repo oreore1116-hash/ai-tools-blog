@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPublishedPosts } from '../../lib/posts';
+const posts = await getPublishedPosts();
+---
+<BaseLayout title="記事一覧" description="AIツールラボの全記事一覧です。">
+  <div class="container">
+    <Breadcrumb items={[{ name: 'ホーム', href: '/' }, { name: '記事一覧' }]} />
+    <h1>記事一覧</h1>
+    <ul class="post-grid">{posts.map((p) => <PostCard post={p} />)}</ul>
+  </div>
+</BaseLayout>

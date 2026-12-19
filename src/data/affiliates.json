@@ -1,0 +1,57 @@
+[
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "vendor": "OpenAI",
+    "officialUrl": "https://chatgpt.com/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式アフィリエイトなし。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "vendor": "Anthropic",
+    "officialUrl": "https://claude.ai/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式アフィリエイトなし。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "vendor": "Google",
+    "officialUrl": "https://gemini.google.com/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式アフィリエイトなし。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "vendor": "Notion Labs",
+    "officialUrl": "https://www.notion.com/",
+    "program": "direct",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式パートナープログラムあり（要申請）。承認後に affiliateUrl を設定して active を true に。"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "vendor": "Canva",
+    "officialUrl": "https://www.canva.com/",
+    "program": "direct",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式アフィリエイト（Canva Affiliate Program）。承認後に設定。"
+  }
+]

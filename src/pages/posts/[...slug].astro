@@ -1,0 +1,139 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import PrNotice from '../../components/PrNotice.astro';
+import Toc from '../../components/Toc.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import PostCard from '../../components/PostCard.astro';
+import { SITE, CATEGORIES } from '../../site.config';
+import { getPublishedPosts, formatDate, postUrl, relatedPosts, tagSlug, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, all: posts } }));
+}
+
+interface Props { post: Post; all: Post[] }
+const { post, all } = Astro.props;
+const { Content, headings } = await render(post);
+const d = post.data;
+const cat = CATEGORIES[d.category];
+const url = new URL(postUrl(post), Astro.site).toString();
+const related = relatedPosts(post, all);
+
+const crumbs = [
+  { name: 'ホーム', href: '/' },
+  { name: cat.label, href: `/category/${d.category}/` },
+  { name: d.title },
+];
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: d.title,
+    description: d.description,
+    datePublished: d.pubDate.toISOString(),
+    dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
+    mainEntityOfPage: url,
+    image: new URL(d.heroImage ?? SITE.defaultOgImage, Astro.site).toString(),
+    inLanguage: SITE.lang,
+    author: { '@type': 'Person', name: SITE.author.name, url: new URL('/about/', Astro.site).toString() },
+    publisher: { '@type': 'Organization', name: SITE.name, url: Astro.site?.toString() },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: new URL(c.href ?? postUrl(post), Astro.site).toString(),
+    })),
+  },
+];
+if (d.faq.length) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+
+const shareText = encodeURIComponent(`${d.title}｜${SITE.name}`);
+---
+<BaseLayout
+  title={d.title}
+  description={d.description}
+  image={d.heroImage}
+  type="article"
+  publishedTime={d.pubDate}
+  modifiedTime={d.updatedDate}
+  noindex={d.draft}
+  jsonLd={jsonLd}
+>
+  <div class="narrow">
+    <Breadcrumb items={crumbs} />
+    <article class="prose">
+      <h1>{d.title}</h1>
+      <div class="meta">
+        <a class="badge" href={`/category/${d.category}/`}>{cat.label}</a>
+        <span>公開：<time datetime={d.pubDate.toISOString()}>{formatDate(d.pubDate)}</time></span>
+        {d.updatedDate && <span>更新：<time datetime={d.updatedDate.toISOString()}>{formatDate(d.updatedDate)}</time></span>}
+      </div>
+      {d.sponsored && <PrNotice />}
+      {d.heroImage && <img src={d.heroImage} alt={d.heroAlt ?? ''} width="1200" height="630" />}
+      <Toc headings={headings} />
+      <Content />
+
+      {d.faq.length > 0 && (
+        <section>
+          <h2 id="faq">よくある質問</h2>
+          <dl class="faq">
+            {d.faq.map((f) => (<><dt>{f.q}</dt><dd>{f.a}</dd></>))}
+          </dl>
+        </section>
+      )}
+
+      {d.tools.length > 0 && (
+        <section>
+          <h2 id="tools">この記事で紹介したツール</h2>
+          {d.tools.map((id) => <ToolCard id={id} />)}
+        </section>
+      )}
+
+      {(d.sources.length > 0 || d.factCheckedAt) && (
+        <section class="sources">
+          <h3>参考情報</h3>
+          {d.factCheckedAt && <p>料金・機能などの情報は{formatDate(d.factCheckedAt)}時点のものです。最新情報は各公式サイトをご確認ください。</p>}
+          {d.sources.length > 0 && <ul>{d.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.title}</a></li>)}</ul>}
+        </section>
+      )}
+
+      {d.tags.length > 0 && (
+        <p class="meta">タグ：{d.tags.map((t) => <a class="badge" href={`/tags/${tagSlug(t)}/`}>#{t}</a>)}</p>
+      )}
+
+      <div class="share">
+        <a href={`https://x.com/intent/post?text=${shareText}&url=${encodeURIComponent(url)}`} target="_blank" rel="noopener">Xでシェア</a>
+        <a href={`https://www.threads.net/intent/post?text=${shareText}%20${encodeURIComponent(url)}`} target="_blank" rel="noopener">Threadsでシェア</a>
+      </div>
+
+      <div class="author-box">
+        <div class="avatar" aria-hidden="true">{SITE.author.name.slice(0, 1)}</div>
+        <div>
+          <strong>{SITE.author.name}</strong>
+          <p style="margin:4px 0 0">{SITE.author.bio} <a href="/about/">プロフィール</a></p>
+        </div>
+      </div>
+    </article>
+
+    {related.length > 0 && (
+      <section>
+        <h2>関連記事</h2>
+        <ul class="post-grid">{related.map((p) => <PostCard post={p} />)}</ul>
+      </section>
+    )}
+  </div>
+</BaseLayout>

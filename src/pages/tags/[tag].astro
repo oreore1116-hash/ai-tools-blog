@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPublishedPosts, tagSlug, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  const tags = new Map<string, string>();
+  for (const p of posts) for (const t of p.data.tags) tags.set(tagSlug(t), t);
+  return [...tags].map(([slug, name]) => ({
+    params: { tag: slug },
+    props: { name, posts: posts.filter((p) => p.data.tags.some((t) => tagSlug(t) === slug)) },
+  }));
+}
+interface Props { name: string; posts: Post[] }
+const { name, posts } = Astro.props;
+---
+<BaseLayout title={`「${name}」の記事一覧`} description={`「${name}」に関する記事の一覧です。`} noindex={posts.length < 2}>
+  <div class="container">
+    <Breadcrumb items={[{ name: 'ホーム', href: '/' }, { name: `#${name}` }]} />
+    <h1>#{name}</h1>
+    <ul class="post-grid">{posts.map((p) => <PostCard post={p} />)}</ul>
+  </div>
+</BaseLayout>

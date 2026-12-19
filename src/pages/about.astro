@@ -1,0 +1,37 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE } from '../site.config';
+import { formatDate } from '../lib/posts';
+const aboutLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: '運営者情報',
+  mainEntity: { '@type': 'Person', name: SITE.author.name, description: SITE.author.bio },
+};
+---
+<PageLayout title="運営者情報" description={`${SITE.name}の運営者プロフィールとサイトの編集方針です。`}>
+  <script type="application/ld+json" set:html={JSON.stringify(aboutLd)} />
+  <h2>サイトについて</h2>
+  <table>
+    <tbody>
+      <tr><th>サイト名</th><td>{SITE.name}</td></tr>
+      <tr><th>URL</th><td>{Astro.site?.toString()}</td></tr>
+      <tr><th>運営者</th><td>{SITE.author.name}</td></tr>
+      <tr><th>開設日</th><td>{formatDate(new Date(SITE.establishedAt))}</td></tr>
+      <tr><th>お問い合わせ</th><td><a href="/contact/">お問い合わせフォーム</a></td></tr>
+    </tbody>
+  </table>
+
+  <h2>プロフィール</h2>
+  <p>{SITE.author.bio}</p>
+  <p>本業ではChatGPTやClaudeなどの生成AI、NotionをはじめとするSaaSツールを使って資料作成や情報整理を効率化しています。「結局どのツールを選べばいいの？」という疑問に、実際の使用感と公式情報をもとに答えることを目指しています。</p>
+
+  <h2>編集方針</h2>
+  <ul>
+    <li>料金・機能などの事実情報は、各サービスの公式サイトで確認したうえで掲載し、確認日を記事内に明記します。</li>
+    <li>広告（アフィリエイト）を含む記事には、冒頭に「PR」表記を行います。</li>
+    <li>広告報酬の有無にかかわらず、読者にとって役立つと判断したツールのみを紹介します。デメリットや向いていない人についても記載します。</li>
+    <li>記事の作成にはAIツールを補助的に使用することがあります。公開前に運営者が内容を確認しています。</li>
+    <li>情報に誤りを見つけた場合は速やかに修正します。お気づきの点は<a href="/contact/">お問い合わせ</a>からお知らせください。</li>
+  </ul>
+</PageLayout>
