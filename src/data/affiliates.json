@@ -41,7 +41,7 @@
     "affiliateUrl": "",
     "impressionPixel": "",
     "active": false,
-    "note": "公式パートナープログラムあり（要申請）。承認後に affiliateUrl を設定して active を true に。"
+    "note": "公式アフィリエイト（PartnerStack経由で申請、週次審査）。新規ワークスペースが180日以内にPlus/Businessへ有料化すると報酬（2026-12時点の公式ページ記載）。承認後に affiliateUrl を設定して active を true に。"
   },
   {
     "id": "canva",
