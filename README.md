@@ -36,7 +36,7 @@ Node.js 22.23 以上が必要です。
    - ビルドコマンド：`npm run build`
    - デプロイコマンド：`npx wrangler deploy`
    - 本番ブランチ：`main`
-3. **ビルド変数** に `SITE_URL` = 公開URL（例：`https://ai-tools-blog.oreore1116.workers.dev`、独自ドメインならそのURL）を追加
+3. **ビルド変数** に `SITE_URL` = 公開URL（例：`https://ai-tools-blog.aitoolslabmore.workers.dev`、独自ドメインならそのURL）を追加
 4. 以後 main へのマージで自動公開されます
 
 独自ドメインを使う場合は、Workerの **設定 → ドメインとルート** から追加し、`SITE_URL` を変更して再デプロイしてください。
