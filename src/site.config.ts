@@ -17,6 +17,8 @@ export const SITE = {
   establishedAt: '2026-12-19',
   // お問い合わせフォームのURL（Googleフォーム等）。未設定の間はお問い合わせページに準備中と表示されます。
   contactFormUrl: 'https://forms.gle/aJkBKveWaDY5EuEL6',
+  // Google Search Console の所有権確認用（HTMLタグの content の値）
+  googleSiteVerification: 'HGwzbgutndLlzKLs7dtlAhD_gepjKTlw8hwbWhH5QHw',
   social: {
     x: '', // 例: 'aitoolslab_jp'（@なし）
     threads: '', // 例: 'aitoolslab_jp'
