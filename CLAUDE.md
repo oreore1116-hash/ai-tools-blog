@@ -16,6 +16,8 @@
 - `src/data/affiliates.json` アフィリエイトリンクの一元管理。本文では `[名前](aff:id)` と書く
 - `src/lib/remark-affiliate-links.mjs` `aff:` リンクの変換
 - `src/site.config.ts` サイト名・運営者・カテゴリ・SNS
+- `docs/TOPIC_BACKLOG.md` 記事ネタ帳（自動作成はここの上から順に書く）
+- `docs/AUTOMATION.md` 記事の自動作成（定期実行）の手順書
 - `src/pages/` 固定ページ（about / privacy / disclaimer / contact）、一覧、RSS、robots.txt
 
 ## 運用ルール
