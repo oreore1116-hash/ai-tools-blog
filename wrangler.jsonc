@@ -1,0 +1,15 @@
+{
+  // Cloudflare Workers（静的アセット）でブログを配信する設定。
+  // Workers Builds のデプロイコマンド `npx wrangler deploy` がこのファイルを読み、
+  // `npm run build` で生成された dist/ をそのまま公開します（サーバー処理なし）。
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-tools-blog",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist",
+    // 存在しないURLは dist/404.html を404ステータスで返す
+    "not_found_handling": "404-page",
+    // /posts/xxx → /posts/xxx/ のように末尾スラッシュ付きURLに統一（astro.config の trailingSlash: 'always' と一致）
+    "html_handling": "force-trailing-slash"
+  }
+}
