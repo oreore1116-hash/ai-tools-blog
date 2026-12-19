@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { remarkAffiliateLinks } from './src/lib/remark-affiliate-links.mjs';
 
 // 本番URL。Cloudflare のビルド変数 SITE_URL で上書きできます（独自ドメイン取得後に設定）。
-const SITE_URL = process.env.SITE_URL ?? 'https://ai-tools-blog.workers.dev';
+const SITE_URL = process.env.SITE_URL ?? 'https://ai-tools-blog.oreore1116.workers.dev';
 
 export default defineConfig({
   site: SITE_URL,

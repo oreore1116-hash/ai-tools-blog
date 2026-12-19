@@ -21,6 +21,7 @@ const ogImage = new URL(image ?? SITE.defaultOgImage, Astro.site);
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
 {noindex && <meta name="robots" content="noindex" />}
+{SITE.googleSiteVerification && <meta name="google-site-verification" content={SITE.googleSiteVerification} />}
 <meta property="og:site_name" content={SITE.name} />
 <meta property="og:locale" content={SITE.locale} />
 <meta property="og:type" content={type} />
