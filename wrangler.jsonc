@@ -11,5 +11,7 @@
     "not_found_handling": "404-page",
     // /posts/xxx → /posts/xxx/ のように末尾スラッシュ付きURLに統一（astro.config の trailingSlash: 'always' と一致）
     "html_handling": "force-trailing-slash"
-  }
+  },
+  // PRごとのプレビュー（Workers Builds の非本番ブランチで実行される `wrangler preview`）に必要。中身は空でよい
+  "previews": {}
 }
