@@ -53,5 +53,16 @@
     "impressionPixel": "",
     "active": false,
     "note": "公式アフィリエイト（Canva Affiliate Program）。承認後に設定。"
+  },
+  {
+    "id": "notta",
+    "name": "Notta",
+    "vendor": "Notta",
+    "officialUrl": "https://www.notta.ai/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "A8.netで提携申請済み（審査中、2026-12時点）。承認後に program を a8、affiliateUrl を設定して active を true に。"
   }
 ]
