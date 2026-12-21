@@ -41,7 +41,7 @@
     "affiliateUrl": "",
     "impressionPixel": "",
     "active": false,
-    "note": "公式アフィリエイト（PartnerStack経由で申請、週次審査）。新規ワークスペースが180日以内にPlus/Businessへ有料化すると報酬（2026-12時点の公式ページ記載）。承認後に affiliateUrl を設定して active を true に。"
+    "note": "公式アフィリエイト（PartnerStack）は2026-12時点で新規受付停止中（公式ページ記載）。再開したら申請。それまでは公式サイトへの通常リンク。"
   },
   {
     "id": "canva",
@@ -52,17 +52,39 @@
     "affiliateUrl": "",
     "impressionPixel": "",
     "active": false,
-    "note": "公式アフィリエイト（Canva Affiliate Program）。承認後に設定。"
+    "note": "旧アフィリエイト（Impact）はCanvassador（招待制）に置き換わり、2026-12時点で応募停止中。それまでは公式サイトへの通常リンク。"
   },
   {
     "id": "notta",
     "name": "Notta",
     "vendor": "Notta",
     "officialUrl": "https://www.notta.ai/",
-    "program": "none",
-    "affiliateUrl": "",
-    "impressionPixel": "",
-    "active": false,
-    "note": "A8.netで提携申請済み（審査中、2026-12時点）。承認後に program を a8、affiliateUrl を設定して active を true に。"
+    "program": "a8",
+    "affiliateUrl": "https://px.a8.net/svt/ejp?a8mat=4BIV85+3JES8I+5988+5YRHE",
+    "impressionPixel": "https://www11.a8.net/0.gif?a8mat=4BIV85+3JES8I+5988+5YRHE",
+    "active": true,
+    "note": "A8.net（プログラムID s00000024524001、2026-12-21提携）。新規有料プラン契約30%。成果対象はPCのWEB版からのプレミアム/ビジネスプラン申込のみ（スマホ・アプリは否認）。"
+  },
+  {
+    "id": "notta-memo",
+    "name": "Notta Memo",
+    "vendor": "Notta",
+    "officialUrl": "https://www.notta.ai/",
+    "program": "a8",
+    "affiliateUrl": "https://px.a8.net/svt/ejp?a8mat=4BIV86+28DJG2+5988+BX3J6",
+    "impressionPixel": "https://www12.a8.net/0.gif?a8mat=4BIV86+28DJG2+5988+BX3J6",
+    "active": true,
+    "note": "AIボイスレコーダー。A8.net（プログラムID s00000024524002、2026-12-21提携）。購入額の10%。officialUrlは製品ページ確認後に差し替え可。"
+  },
+  {
+    "id": "notta-brain",
+    "name": "Notta Brain",
+    "vendor": "Notta",
+    "officialUrl": "https://www.notta.ai/",
+    "program": "a8",
+    "affiliateUrl": "https://px.a8.net/svt/ejp?a8mat=4BIV86+2AR9V6+5988+HVFKY",
+    "impressionPixel": "https://www16.a8.net/0.gif?a8mat=4BIV86+2AR9V6+5988+HVFKY",
+    "active": true,
+    "note": "AIエージェント（情報整理・資料作成）。A8.net（プログラムID s00000024524003、2026-12-21提携）。新規有料プラン契約30%。officialUrlは製品ページ確認後に差し替え可。"
   }
 ]
