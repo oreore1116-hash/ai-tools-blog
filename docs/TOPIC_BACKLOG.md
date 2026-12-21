@@ -13,8 +13,8 @@
 | --- | --- | --- | --- | --- | --- |
 | done | how-to-choose-ai-tools | AIツール 選び方 | guide | chatgpt, claude, gemini | 初期記事 |
 | done | chatgpt-claude-gemini-comparison | ChatGPT Claude Gemini 比較 | ai-chat | chatgpt, claude, gemini | 初期記事 |
-| pr | notion-ai-guide | Notion AI 料金 できること | productivity | notion | Notionは公式パートナー制度あり |
-| todo | ai-meeting-minutes-tools | AI 議事録 ツール 比較 | productivity | notta | 国内ASPで扱いのあるツールが多いジャンル |
+| done | notion-ai-guide | Notion AI 料金 できること | productivity | notion | Notionは公式パートナー制度あり |
+| pr | ai-meeting-minutes-tools | AI 議事録 ツール 比較 | productivity | notta, notion | 国内ASPで扱いのあるツールが多いジャンル |
 | todo | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトあり |
 | todo | chatgpt-plans-comparison | ChatGPT 有料プラン 違い | ai-chat | chatgpt | 料金は必ず公式で確認 |
 | todo | claude-plans-comparison | Claude 料金プラン 比較 | ai-chat | claude | 料金は必ず公式で確認 |
