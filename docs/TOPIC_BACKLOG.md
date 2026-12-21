@@ -21,7 +21,7 @@
 | todo | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
 | todo | ai-image-generator-comparison | 画像生成AI 比較 おすすめ | ai-image | canva | 商用利用の可否を必ず書く |
 | todo | gemini-google-workspace | Gemini Gmail ドキュメント 使い方 | productivity | gemini | Google Workspaceとの連携 |
-| todo | ai-slide-tools | AI スライド 作成 ツール | productivity |  | Gamma等。料金・日本語対応を比較 |
+| todo | ai-slide-tools | AI スライド 作成 ツール | productivity | gamma | Gamma等。料金・日本語対応を比較 |
 | todo | ai-writing-tools-comparison | AIライティングツール 比較 | ai-writing |  | 国内ASP取り扱いツールを優先して調査 |
 | todo | perplexity-guide | Perplexity 使い方 | ai-chat |  | 検索AI。出典表示の仕組みを解説 |
 | todo | microsoft-copilot-guide | Microsoft Copilot 使い方 無料 | ai-chat |  | 個人向けと法人向けの違い |
