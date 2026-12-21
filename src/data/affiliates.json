@@ -86,5 +86,16 @@
     "impressionPixel": "https://www16.a8.net/0.gif?a8mat=4BIV86+2AR9V6+5988+HVFKY",
     "active": true,
     "note": "AIエージェント（情報整理・資料作成）。A8.net（プログラムID s00000024524003、2026-12-21提携）。新規有料プラン契約30%。officialUrlは製品ページ確認後に差し替え可。"
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "vendor": "Gamma",
+    "officialUrl": "https://gamma.app/",
+    "program": "direct",
+    "affiliateUrl": "https://try.gamma.app/c0f81bph5zr5",
+    "impressionPixel": "",
+    "active": true,
+    "note": "公式アフィリエイト（PartnerStack、2026-12-21承認）。紹介した有料顧客の初年度売上の25%。"
   }
 ]
