@@ -69,12 +69,12 @@
     "id": "notta-memo",
     "name": "Notta Memo",
     "vendor": "Notta",
-    "officialUrl": "https://www.notta.ai/",
+    "officialUrl": "https://www.notta.ai/hardware/memo",
     "program": "a8",
     "affiliateUrl": "https://px.a8.net/svt/ejp?a8mat=4BIV86+28DJG2+5988+BX3J6",
     "impressionPixel": "https://www12.a8.net/0.gif?a8mat=4BIV86+28DJG2+5988+BX3J6",
     "active": true,
-    "note": "AIボイスレコーダー。A8.net（プログラムID s00000024524002、2026-12-21提携）。購入額の10%。officialUrlは製品ページ確認後に差し替え可。"
+    "note": "AIボイスレコーダー。A8.net（プログラムID s00000024524002、2026-12-21提携）。購入額の10%。読者向けクーポン NOTTA.AI5（初回注文5%OFF、期限・併用条件の記載なし。2026-12-21の承認メールで案内）を ai-meeting-minutes-tools に掲載。"
   },
   {
     "id": "notta-brain",
