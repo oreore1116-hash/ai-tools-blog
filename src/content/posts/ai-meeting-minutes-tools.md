@@ -2,9 +2,10 @@
 title: AI議事録ツール比較｜Notta・Meet・Zoom・Notionの選び方
 description: AI議事録ツールを、専用ツールのNottaと、Google Meet・Zoom・Notionに付いているAI議事録機能に分けて比較しました。料金の考え方、日本語対応、向いている人・注意点を公式情報をもとに初心者向けに整理しています。
 pubDate: 2026-12-21
+updatedDate: 2026-12-22
 category: productivity
 tags: [AI議事録, 文字起こし, 業務効率化, AIツール, 比較]
-tools: [notta, notion]
+tools: [notta, notta-memo, notion]
 sponsored: true
 faq:
   - q: AI議事録ツールは無料で使えますか？
@@ -20,6 +21,10 @@ sources:
     url: https://www.notta.ai/business/pricing
   - title: Notta 多言語・グローバル会議対応（公式）
     url: https://www.notta.ai/business/issues/global
+  - title: Notta Memo 製品ページ（公式）
+    url: https://www.notta.ai/hardware/memo
+  - title: Notta Memo（Notta公式ストア）
+    url: https://shop.notta.ai/ja-jp/products/notta-memo-jp
   - title: Google Meet の AI がユーザーに代わってメモを作成できるようにする（Google Workspace 公式ヘルプ）
     url: https://knowledge.workspace.google.com/admin/meet/let-google-meet-ai-take-notes-for-my-users?hl=ja
   - title: Zoom AIメモ作成（Zoom 公式）
@@ -103,6 +108,23 @@ AI議事録ツールの基本的な機能は、次の3つです。
 
 - 社内の会議ツールが1つで、そのツールのAI機能を追加費用なしで使える人（まずは付属機能で十分な場合があります）
 - 無料で長時間の会議を文字起こししたい人（フリープランは時間・回数の上限があります）
+
+### 対面や通話の録音が多い人には「Notta Memo」（5%OFFクーポンあり）
+
+対面の打ち合わせや通話の録音が多いなら、Nottaのカード型AIボイスレコーダー[Notta Memo](aff:notta-memo)もあります。アプリやWeb版のNottaとは別に購入する録音用の機器です。公式サイトでは、次のように案内されています（2026年12月22日確認）。
+
+- 重さ約28g、厚さ3.5mmのカード型で、連続録音は約30時間
+- 対面と通話の録音モードを切り替えて使う
+- 購入すると、月600分までの文字起こしが付く
+
+Notta社から、当サイトの読者向けに使えるクーポンの案内を受けています。
+
+> **クーポンコード：`NOTTA.AI5`**
+> Notta Memoの**初回注文が5%OFF**になります。2回目以降の注文は対象外です。
+
+有効期限や、セール・ほかのクーポンとの併用については案内がありません。公式ストアでは別の割引が行われていることもあるので、**注文を確定する前に、割引後の金額を見比べて**ください。価格も時期によって変わるため、最新の金額は公式ストアで確認しましょう。
+
+Web会議の文字起こしが中心なら、専用の機器がなくてもNotta本体で対応できます。
 
 ## Google Meet：Geminiが自動でメモを作成
 
