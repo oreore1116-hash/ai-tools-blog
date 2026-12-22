@@ -26,6 +26,6 @@
 | todo | perplexity-guide | Perplexity 使い方 | ai-chat |  | 検索AI。出典表示の仕組みを解説 |
 | todo | microsoft-copilot-guide | Microsoft Copilot 使い方 無料 | ai-chat |  | 個人向けと法人向けの違い |
 | todo | ai-translation-tools | AI翻訳 ツール 比較 DeepL | ai-writing |  | DeepLと対話型AIの使い分け |
-| todo | ai-video-generator-comparison | 動画生成AI 比較 | ai-image |  | 商用利用・料金体系を比較 |
+| todo | ai-video-generator-comparison | 動画生成AI 比較 | ai-image | pixverse | 商用利用・料金体系を比較 |
 | todo | ai-business-security | 生成AI 仕事 情報漏えい 対策 | guide | chatgpt, claude, gemini | 学習へのデータ利用設定など |
 | todo | zapier-ai-automation | Zapier AI 自動化 | productivity | make | ノーコード自動化。Make（提携済み）との比較も入れる |

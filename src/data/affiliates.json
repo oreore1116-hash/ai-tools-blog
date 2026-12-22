@@ -108,5 +108,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "公式アフィリエイト（Make Affiliate、2026-12-23登録、コード aitoolslabjp）。有料化した紹介ユーザーの支払い35%×12か月。出金は有料ユーザー3人以上・100ドル以上・Wise経由。"
+  },
+  {
+    "id": "pixverse",
+    "name": "PixVerse",
+    "vendor": "PixVerse（MOTIVAI PRIVATE LIMITED）",
+    "officialUrl": "https://pixverse.ai/",
+    "program": "direct",
+    "affiliateUrl": "https://motivaiprivatelimited.sjv.io/1G0Zxz",
+    "impressionPixel": "",
+    "active": true,
+    "note": "公式アフィリエイト（Impact、2026-12-23承認）。サブスク支払いの30%（最長12か月・Cookie 90日）。Impactの所有権確認タグは site.config の impactSiteVerification。"
   }
 ]
