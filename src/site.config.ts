@@ -19,6 +19,8 @@ export const SITE = {
   contactFormUrl: 'https://forms.gle/aJkBKveWaDY5EuEL6',
   // Google Search Console の所有権確認用（HTMLタグの content の値）
   googleSiteVerification: 'HGwzbgutndLlzKLs7dtlAhD_gepjKTlw8hwbWhH5QHw',
+  // Impact（PixVerse等のアフィリエイト）の所有権確認用（metaタグの value の値）
+  impactSiteVerification: 'fdba9fec-f84d-4dce-b82f-537d0288058b',
   social: {
     x: '', // 例: 'aitoolslab_jp'（@なし）
     threads: '', // 例: 'aitoolslab_jp'
