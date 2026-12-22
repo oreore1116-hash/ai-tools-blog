@@ -97,5 +97,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "公式アフィリエイト（PartnerStack、2026-12-21承認）。紹介した有料顧客の初年度売上の25%。"
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "vendor": "Make (Celonis)",
+    "officialUrl": "https://www.make.com/",
+    "program": "direct",
+    "affiliateUrl": "https://www.make.com/en/register?pc=aitoolslabjp",
+    "impressionPixel": "",
+    "active": true,
+    "note": "公式アフィリエイト（Make Affiliate、2026-12-23登録、コード aitoolslabjp）。有料化した紹介ユーザーの支払い35%×12か月。出金は有料ユーザー3人以上・100ドル以上・Wise経由。"
   }
 ]
