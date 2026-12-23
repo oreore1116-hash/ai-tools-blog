@@ -2,10 +2,10 @@
 title: AI議事録ツール比較｜Notta・Meet・Zoom・Notionの選び方
 description: AI議事録ツールを、専用ツールのNottaと、Google Meet・Zoom・Notionに付いているAI議事録機能に分けて比較しました。料金の考え方、日本語対応、向いている人・注意点を公式情報をもとに初心者向けに整理しています。
 pubDate: 2026-12-21
-updatedDate: 2026-12-22
+updatedDate: 2026-12-23
 category: productivity
 tags: [AI議事録, 文字起こし, 業務効率化, AIツール, 比較]
-tools: [notta, notta-memo, notion]
+tools: [notta, notta-memo, tldv, notion]
 sponsored: true
 faq:
   - q: AI議事録ツールは無料で使えますか？
@@ -25,6 +25,10 @@ sources:
     url: https://www.notta.ai/hardware/memo
   - title: Notta Memo（Notta公式ストア）
     url: https://shop.notta.ai/ja-jp/products/notta-memo-jp
+  - title: tl;dv 公式サイト
+    url: https://tldv.io/ja/
+  - title: tl;dv 料金プラン（公式）
+    url: https://tldv.io/ja/pricing/
   - title: Google Meet の AI がユーザーに代わってメモを作成できるようにする（Google Workspace 公式ヘルプ）
     url: https://knowledge.workspace.google.com/admin/meet/let-google-meet-ai-take-notes-for-my-users?hl=ja
   - title: Zoom AIメモ作成（Zoom 公式）
@@ -65,11 +69,12 @@ AI議事録ツールの基本的な機能は、次の3つです。
 
 ## 比較表：専用ツールと付属機能の違い
 
-今回取り上げる4つを、公式情報をもとに比較します。
+今回取り上げる5つを、公式情報をもとに比較します。
 
 | ツール | タイプ | 使える条件（2026年12月時点） | 主な対象 |
 | --- | --- | --- | --- |
 | Notta | 専用ツール | フリープランあり（上限あり）。有料はプレミアム・ビジネスなど | Zoom・Teams・Google Meet・Webex、対面録音、音声ファイル |
+| tl;dv | 専用ツール | 無料プランあり（AI議事録は10回までなど上限あり）。有料はProなど | Zoom・Google Meet・Microsoft Teams、対面・ハイブリッド会議 |
 | Google Meet（Gemini） | 会議ツールの付属機能 | Google Workspace の Business Standard・Business Plus・Enterprise Standard・Enterprise Plus | Google Meet の会議 |
 | Zoom（AIメモ作成） | 会議ツールの付属機能 | Zoom Workplace の有料プランなど。無料のベーシックはAIメモ作成が月3回までなどの制限あり | Zoomの会議（公式ではTeams・Google Meet等にも対応と案内） |
 | Notion AI議事録 | メモアプリの付属機能 | Notion のビジネス・エンタープライズプラン | 会議の音声、音声ファイル |
@@ -125,6 +130,33 @@ Notta社から、当サイトの読者向けに使えるクーポンの案内を
 有効期限や、セール・ほかのクーポンとの併用については案内がありません。公式ストアでは別の割引が行われていることもあるので、**注文を確定する前に、割引後の金額を見比べて**ください。価格も時期によって変わるため、最新の金額は公式ストアで確認しましょう。
 
 Web会議の文字起こしが中心なら、専用の機器がなくてもNotta本体で対応できます。
+
+## tl;dv：無料で録画・文字起こしから始められる専用ツール
+
+[tl;dv](aff:tldv)も、Zoom・Google Meet・Microsoft Teamsの会議を録画・文字起こしして、AIが議事録をまとめてくれる専用ツールです。公式サイトでは、対面やハイブリッドの会議にも対応していると案内されています。
+
+### tl;dvの主な機能
+
+公式サイトで案内されている主な機能は次のとおりです（2026年12月23日確認）。
+
+- 会議の録画と自動文字起こし（100以上の言語に対応）
+- 要約・決定事項・タスクをまとめたAI議事録
+- SalesforceやHubSpotなどCRMへの反映
+- 複数の会議をまとめた分析
+- Slack・メール・カレンダーとの連携
+
+また公式サイトでは、**お客様のデータをAIモデルの学習に使用しない**と明記されています。
+
+### tl;dvの料金の考え方
+
+無料プランがあり、クレジットカードの登録なしで始められます。公式サイトによると、無料プランでも録画と100以上の言語での文字起こしは無制限ですが、**AI議事録は10回まで**、AIへの質問も10回までと、AI機能には上限があります。
+
+AI議事録を毎回の会議で使うなら、Proなどの有料プランが前提です。公式の料金ページでは年払いにすると割引になると案内されています。最新の金額は[公式の料金ページ](https://tldv.io/ja/pricing/)で確認してください。
+
+### tl;dvが向いている人・向いていない人
+
+- 向いている人：まず無料で録画と文字起こしを試したい人、営業の会議内容をCRMに残したい人
+- 向いていない人：AI議事録を毎回無料で使いたい人（無料プランは回数の上限があります）、Web会議の文字起こしより対面の録音が中心の人（その場合は録音機器のNotta Memoなども候補です）
 
 ## Google Meet：Geminiが自動でメモを作成
 
@@ -187,7 +219,7 @@ AIツール全般の選び方は、[AIツールの選び方の記事](/posts/how
 
 - AI議事録には、**専用ツール**と**会議ツール・メモアプリの付属機能**の2種類がある
 - 会議ツールが1つなら、まずは**Google MeetのGeminiやZoomのAIメモ作成**など付属機能を確認する
-- 複数の会議ツールや対面の会議、録音ファイルもまとめて扱いたいなら、**Nottaのような専用ツール**が候補
+- 複数の会議ツールや対面の会議、録音ファイルもまとめて扱いたいなら、**Nottaやtl;dvのような専用ツール**が候補
 - Notionで情報を管理しているなら、ビジネスプラン以上の**Notion AI議事録**も選択肢
 - どのツールも無料の範囲には上限があり、AIの文字起こしは完璧ではないため、**大事な議事録は人が最終確認**する
 
