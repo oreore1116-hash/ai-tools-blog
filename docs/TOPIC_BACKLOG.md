@@ -15,7 +15,7 @@
 | done | chatgpt-claude-gemini-comparison | ChatGPT Claude Gemini 比較 | ai-chat | chatgpt, claude, gemini | 初期記事 |
 | done | notion-ai-guide | Notion AI 料金 できること | productivity | notion | Notionは公式パートナー制度あり |
 | done | ai-meeting-minutes-tools | AI 議事録 ツール 比較 | productivity | notta, notion | 国内ASPで扱いのあるツールが多いジャンル |
-| pr | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトは新規受付停止中（2026-12時点） |
+| done | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトは新規受付停止中（2026-12時点） |
 | todo | chatgpt-plans-comparison | ChatGPT 有料プラン 違い | ai-chat | chatgpt | 料金は必ず公式で確認 |
 | todo | claude-plans-comparison | Claude 料金プラン 比較 | ai-chat | claude | 料金は必ず公式で確認 |
 | todo | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
@@ -26,6 +26,6 @@
 | todo | perplexity-guide | Perplexity 使い方 | ai-chat |  | 検索AI。出典表示の仕組みを解説 |
 | todo | microsoft-copilot-guide | Microsoft Copilot 使い方 無料 | ai-chat |  | 個人向けと法人向けの違い |
 | todo | ai-translation-tools | AI翻訳 ツール 比較 DeepL | ai-writing |  | DeepLと対話型AIの使い分け |
-| todo | ai-video-generator-comparison | 動画生成AI 比較 | ai-image | pixverse | 商用利用・料金体系を比較 |
+| pr | ai-video-generator-comparison | 動画生成AI 比較 | ai-image | pixverse, google-flow, runway, kling, adobe-firefly | 商用利用・料金体系を比較 |
 | todo | ai-business-security | 生成AI 仕事 情報漏えい 対策 | guide | chatgpt, claude, gemini | 学習へのデータ利用設定など |
 | todo | zapier-ai-automation | Zapier AI 自動化 | productivity | make | ノーコード自動化。Make（提携済み）との比較も入れる |
