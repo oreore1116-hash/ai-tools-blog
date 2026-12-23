@@ -14,8 +14,8 @@
 | done | how-to-choose-ai-tools | AIツール 選び方 | guide | chatgpt, claude, gemini | 初期記事 |
 | done | chatgpt-claude-gemini-comparison | ChatGPT Claude Gemini 比較 | ai-chat | chatgpt, claude, gemini | 初期記事 |
 | done | notion-ai-guide | Notion AI 料金 できること | productivity | notion | Notionは公式パートナー制度あり |
-| pr | ai-meeting-minutes-tools | AI 議事録 ツール 比較 | productivity | notta, notion | 国内ASPで扱いのあるツールが多いジャンル |
-| todo | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトあり |
+| done | ai-meeting-minutes-tools | AI 議事録 ツール 比較 | productivity | notta, notion | 国内ASPで扱いのあるツールが多いジャンル |
+| pr | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトは新規受付停止中（2026-12時点） |
 | todo | chatgpt-plans-comparison | ChatGPT 有料プラン 違い | ai-chat | chatgpt | 料金は必ず公式で確認 |
 | todo | claude-plans-comparison | Claude 料金プラン 比較 | ai-chat | claude | 料金は必ず公式で確認 |
 | todo | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
