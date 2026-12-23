@@ -119,5 +119,49 @@
     "impressionPixel": "",
     "active": true,
     "note": "公式アフィリエイト（Impact、2026-12-23承認）。サブスク支払いの30%（最長12か月・Cookie 90日）。Impactの所有権確認タグは site.config の impactSiteVerification。"
+  },
+  {
+    "id": "google-flow",
+    "name": "Google Flow",
+    "vendor": "Google",
+    "officialUrl": "https://labs.google/fx/ja/tools/flow",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "Googleの動画生成ツール。提携制度は未調査。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "vendor": "Runway",
+    "officialUrl": "https://runway.com/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "提携制度は未調査。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "kling",
+    "name": "Kling AI",
+    "vendor": "Kuaishou",
+    "officialUrl": "https://kling.ai/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "提携制度は未調査。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "vendor": "Adobe",
+    "officialUrl": "https://www.adobe.com/jp/products/firefly.html",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "提携制度は未調査。公式サイトへの通常リンク。"
   }
 ]
