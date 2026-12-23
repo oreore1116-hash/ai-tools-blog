@@ -163,5 +163,16 @@
     "impressionPixel": "",
     "active": false,
     "note": "提携制度は未調査。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "tldv",
+    "name": "tl;dv",
+    "vendor": "tl;dv",
+    "officialUrl": "https://tldv.io/ja/",
+    "program": "direct",
+    "affiliateUrl": "https://tldv.cello.so/sG9NRgVUUfF",
+    "impressionPixel": "",
+    "active": true,
+    "note": "公式の紹介リンク（Cello経由、2026-12-23発行）。アプリ内表示の条件は「紹介先の支払いの20%・1紹介あたり最大100ドル、紹介された人はPro 30%割引」。公式アンバサダーページの「月額25%継続」とは異なるため、フォーム申込の結果で変わるか要確認。"
   }
 ]
