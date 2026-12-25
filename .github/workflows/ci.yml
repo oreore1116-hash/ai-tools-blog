@@ -15,5 +15,6 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
+      - run: node scripts/social-post.mjs --check
       - run: npm run check
       - run: npm run build
