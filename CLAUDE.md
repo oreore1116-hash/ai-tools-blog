@@ -18,6 +18,7 @@
 - `src/site.config.ts` サイト名・運営者・カテゴリ・SNS
 - `docs/TOPIC_BACKLOG.md` 記事ネタ帳（自動作成はここの上から順に書く）
 - `docs/AUTOMATION.md` 記事の自動作成（定期実行）の手順書
+- `src/data/social-posts.json` X・Threads の紹介文。投稿の仕組みは `docs/SOCIAL.md`
 - `src/pages/` 固定ページ（about / privacy / disclaimer / contact）、一覧、RSS、robots.txt
 
 ## 運用ルール

@@ -1,0 +1,41 @@
+name: SNS自動投稿
+
+# 毎日 19:07（日本時間）に、未投稿の記事を各SNSに1本ずつ紹介する。
+# リポジトリの Variables で SOCIAL_THREADS_ENABLED / SOCIAL_X_ENABLED を true にするまで何も投稿しない。
+on:
+  schedule:
+    - cron: '7 10 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 投稿せず、内容の表示だけ行う
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: social-post
+
+jobs:
+  post:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: node scripts/social-post.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SOCIAL_THREADS_ENABLED: ${{ vars.SOCIAL_THREADS_ENABLED }}
+          SOCIAL_X_ENABLED: ${{ vars.SOCIAL_X_ENABLED }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
