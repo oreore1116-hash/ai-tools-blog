@@ -174,5 +174,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "公式の紹介リンク（Cello経由、2026-12-23発行）。アプリ内表示の条件は「紹介先の支払いの20%・1紹介あたり最大100ドル、紹介された人はPro 30%割引」。公式アンバサダーページの「月額25%継続」とは異なるため、フォーム申込の結果で変わるか要確認。"
+  },
+  {
+    "id": "jotform",
+    "name": "Jotform",
+    "vendor": "Jotform",
+    "officialUrl": "https://www.jotform.com/",
+    "program": "direct",
+    "affiliateUrl": "https://www.jotform.com/ai/agents/?partner=aitoolslabmore",
+    "impressionPixel": "",
+    "active": true,
+    "note": "Jotform公式アフィリエイト（2026-12-28承認）。紹介リンクはJotformの Settings > Partnership で発行。報酬は30%（1年）、最初の30日間は有料登録1件ごとに5ドル上乗せ。リンク先はAIエージェントのページ。"
   }
 ]
