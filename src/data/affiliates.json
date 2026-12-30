@@ -187,6 +187,39 @@
     "note": "Jotform公式アフィリエイト（2026-12-28承認）。紹介リンクはJotformの Settings > Partnership で発行。報酬は30%（1年）、最初の30日間は有料登録1件ごとに5ドル上乗せ。リンク先はAIエージェントのページ。"
   },
   {
+    "id": "google-forms",
+    "name": "Googleフォーム",
+    "vendor": "Google",
+    "officialUrl": "https://workspace.google.com/intl/ja/products/forms/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式サイトへの通常リンク。提携制度は未調査。"
+  },
+  {
+    "id": "tally",
+    "name": "Tally",
+    "vendor": "Tally",
+    "officialUrl": "https://tally.so/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "公式サイトに紹介制度（Referral program）の案内あり。条件は未確認。"
+  },
+  {
+    "id": "typeform",
+    "name": "Typeform",
+    "vendor": "Typeform",
+    "officialUrl": "https://www.typeform.com/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "提携制度は未調査。公式サイトへの通常リンク。"
+  },
+  {
     "id": "ahaslides",
     "name": "AhaSlides",
     "vendor": "AhaSlides",
