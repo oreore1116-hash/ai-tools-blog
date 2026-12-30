@@ -229,5 +229,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "AhaSlides公式アフィリエイト（Reditus経由、2026-12-30登録）。報酬はブログ・動画・SNS経由35%、検索広告経由25%、販売量に応じ最大60%。最低支払額50ドル。支払い先はReditusの「Add payment details」で未設定。"
+  },
+  {
+    "id": "comfy-cloud",
+    "name": "Comfy Cloud",
+    "vendor": "Comfy Org",
+    "officialUrl": "https://www.comfy.org/",
+    "program": "direct",
+    "affiliateUrl": "https://www.comfy.org/?via=reo",
+    "impressionPixel": "",
+    "active": true,
+    "note": "Comfy.org公式アフィリエイト（Rewardful経由、2026-12-30参加）。報酬25%を6か月。指名ワード（Comfy.org/ComfyUI）の検索広告・自己紹介は禁止。Comfy CloudはブラウザでComfyUIを動かすサービス。"
   }
 ]
