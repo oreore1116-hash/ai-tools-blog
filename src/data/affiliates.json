@@ -240,5 +240,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "Comfy.org公式アフィリエイト（Rewardful経由、2026-12-30参加）。報酬25%を6か月。指名ワード（Comfy.org/ComfyUI）の検索広告・自己紹介は禁止。Comfy CloudはブラウザでComfyUIを動かすサービス。"
+  },
+  {
+    "id": "systeme-io",
+    "name": "systeme.io",
+    "vendor": "systeme.io",
+    "officialUrl": "https://systeme.io/jp",
+    "program": "direct",
+    "affiliateUrl": "https://systeme.io/?sa=sa0289952351feffdf781de298a66efe98d84ff5e1",
+    "impressionPixel": "",
+    "active": true,
+    "note": "systeme.io公式アフィリエイト（審査なし、2026-12-30登録）。報酬は有料プランの60%が継続（永続）。紐づけはラストクリック。どのページでもURL末尾に ?sa=（ID）を付ければ紹介リンクになる。"
   }
 ]
