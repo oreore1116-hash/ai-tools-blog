@@ -251,5 +251,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "systeme.io公式アフィリエイト（審査なし、2026-12-30登録）。報酬は有料プランの60%が継続（永続）。紐づけはラストクリック。どのページでもURL末尾に ?sa=（ID）を付ければ紹介リンクになる。"
+  },
+  {
+    "id": "decktopus",
+    "name": "Decktopus",
+    "vendor": "Decktopus",
+    "officialUrl": "https://www.decktopus.com/",
+    "program": "direct",
+    "affiliateUrl": "https://www.decktopus.com/?via=reo",
+    "impressionPixel": "",
+    "active": true,
+    "note": "Decktopus公式アフィリエイト（Rewardful系、2026-12-30登録）。報酬50%。登録画面は「50%継続」表記だが、ダッシュボードには最初の12か月の一部の支払いが対象とも読める記載があり、対象回数・期間は未確定（要確認）。画面は英語のみ。"
   }
 ]
