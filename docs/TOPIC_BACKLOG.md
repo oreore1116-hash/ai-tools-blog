@@ -17,8 +17,8 @@
 | done | ai-meeting-minutes-tools | AI 議事録 ツール 比較 | productivity | notta, notion | 国内ASPで扱いのあるツールが多いジャンル |
 | done | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトは新規受付停止中（2026-12時点） |
 | done | chatgpt-plans-comparison | ChatGPT 有料プラン 違い | ai-chat | chatgpt | 料金は必ず公式で確認 |
-| pr | claude-plans-comparison | Claude 料金プラン 比較 | ai-chat | claude | 料金は必ず公式で確認 |
-| todo | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
+| done | claude-plans-comparison | Claude 料金プラン 比較 | ai-chat | claude | 料金は必ず公式で確認 |
+| pr | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
 | todo | ai-image-generator-comparison | 画像生成AI 比較 おすすめ | ai-image | canva | 商用利用の可否を必ず書く |
 | todo | gemini-google-workspace | Gemini Gmail ドキュメント 使い方 | productivity | gemini | Google Workspaceとの連携 |
 | todo | ai-slide-tools | AI スライド 作成 ツール | productivity | gamma | Gamma等。料金・日本語対応を比較 |
@@ -29,4 +29,4 @@
 | done | ai-video-generator-comparison | 動画生成AI 比較 | ai-image | pixverse, google-flow, runway, kling, adobe-firefly | 商用利用・料金体系を比較 |
 | todo | ai-business-security | 生成AI 仕事 情報漏えい 対策 | guide | chatgpt, claude, gemini | 学習へのデータ利用設定など |
 | todo | zapier-ai-automation | Zapier AI 自動化 | productivity | make | ノーコード自動化。Make（提携済み）との比較も入れる |
-| pr | ai-form-builder-tools | AI フォーム作成 ツール Googleフォーム 比較 | productivity | jotform, google-forms, tally, typeform | Jotform（提携済み）とGoogleフォーム等を比較。料金・日本語対応・無料枠を公式で確認 |
+| done | ai-form-builder-tools | AI フォーム作成 ツール Googleフォーム 比較 | productivity | jotform, google-forms, tally, typeform | Jotform（提携済み）とGoogleフォーム等を比較。料金・日本語対応・無料枠を公式で確認 |
