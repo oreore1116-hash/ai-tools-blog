@@ -18,8 +18,8 @@
 | done | canva-ai-features | Canva AI 使い方 | ai-image | canva | Canva公式アフィリエイトは新規受付停止中（2026-12時点） |
 | done | chatgpt-plans-comparison | ChatGPT 有料プラン 違い | ai-chat | chatgpt | 料金は必ず公式で確認 |
 | done | claude-plans-comparison | Claude 料金プラン 比較 | ai-chat | claude | 料金は必ず公式で確認 |
-| pr | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
-| todo | ai-image-generator-comparison | 画像生成AI 比較 おすすめ | ai-image | canva | 商用利用の可否を必ず書く |
+| done | chatgpt-prompt-basics | ChatGPT プロンプト 書き方 コツ | guide | chatgpt, claude, gemini | 初心者向け入門 |
+| pr | ai-image-generator-comparison | 画像生成AI 比較 おすすめ | ai-image | chatgpt, gemini, canva, adobe-firefly, midjourney, comfy-cloud | 商用利用の可否を必ず書く |
 | todo | gemini-google-workspace | Gemini Gmail ドキュメント 使い方 | productivity | gemini | Google Workspaceとの連携 |
 | todo | ai-slide-tools | AI スライド 作成 ツール | productivity | gamma, ahaslides | Gamma等。料金・日本語対応を比較。AhaSlides（提携済み、クイズ・投票付きプレゼン）も候補 |
 | todo | ai-writing-tools-comparison | AIライティングツール 比較 | ai-writing |  | 国内ASP取り扱いツールを優先して調査 |
