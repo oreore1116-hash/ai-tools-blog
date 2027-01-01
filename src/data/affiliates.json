@@ -273,5 +273,16 @@
     "impressionPixel": "",
     "active": false,
     "note": "提携制度は未調査。公式サイトへの通常リンク。"
+  },
+  {
+    "id": "immersive-translate",
+    "name": "Immersive Translate",
+    "vendor": "Immersive Translate",
+    "officialUrl": "https://immersivetranslate.com/",
+    "program": "direct",
+    "affiliateUrl": "https://immersivetranslate.com/en/?via=reo",
+    "impressionPixel": "",
+    "active": true,
+    "note": "Immersive Translate公式アフィリエイト（Rewardful、2027-01-01登録）。報酬は紹介先の初回購入の20%（継続なし）、Cookie 365日、支払いはPayPal。紹介先は5%割引。"
   }
 ]
