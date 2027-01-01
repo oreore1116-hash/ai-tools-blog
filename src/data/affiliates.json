@@ -262,5 +262,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "Decktopus公式アフィリエイト（2026-12-30登録）。報酬は紹介先の最初の12か月間のうち、最初の3回の支払いに対して50%（無期限の継続ではない）。?via=reo は www.decktopus.com のどのページにも付けられる。画面は英語のみ。"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "vendor": "Midjourney",
+    "officialUrl": "https://www.midjourney.com/",
+    "program": "none",
+    "affiliateUrl": "",
+    "impressionPixel": "",
+    "active": false,
+    "note": "提携制度は未調査。公式サイトへの通常リンク。"
   }
 ]
