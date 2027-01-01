@@ -262,5 +262,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "Decktopus公式アフィリエイト（2026-12-30登録）。報酬は紹介先の最初の12か月間のうち、最初の3回の支払いに対して50%（無期限の継続ではない）。?via=reo は www.decktopus.com のどのページにも付けられる。画面は英語のみ。"
+  },
+  {
+    "id": "immersive-translate",
+    "name": "Immersive Translate",
+    "vendor": "Immersive Translate",
+    "officialUrl": "https://immersivetranslate.com/",
+    "program": "direct",
+    "affiliateUrl": "https://immersivetranslate.com/en/?via=reo",
+    "impressionPixel": "",
+    "active": true,
+    "note": "Immersive Translate公式アフィリエイト（Rewardful、2027-01-01登録）。報酬は紹介先の初回購入の20%（継続なし）、Cookie 365日、支払いはPayPal。紹介先は5%割引。"
   }
 ]
