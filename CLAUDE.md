@@ -24,5 +24,6 @@
 ## 運用ルール
 
 - 記事追加・リライトはPRで行い、マージ＝公開（Cloudflare Workers Builds が main を自動デプロイ）
+- 記事と承認済み案件の紹介リンクのPRは、`docs/AUTOMATION.md` の「自動マージの条件」をすべて満たせば Claude がマージする。それ以外のPRは人がマージする
 - 記事を書くときは事実確認の出典を `sources` に残し、`generatedBy: claude` を付ける
 - 広告表記（PR）・誇大表現の禁止など `docs/ARTICLE_GUIDE.md` の「守るべきルール」は必ず守る
