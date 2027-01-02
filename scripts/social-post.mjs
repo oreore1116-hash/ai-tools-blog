@@ -1,11 +1,12 @@
 /**
- * 公開済みの記事を X と Threads に紹介する。詳しくは docs/SOCIAL.md。
+ * SNSの紹介文の検査と、X への投稿。Threads は Buffer で予約する。詳しくは docs/SOCIAL.md。
  *
  *   node scripts/social-post.mjs --check     紹介文の文字数などを検査（CIで実行）
- *   node scripts/social-post.mjs --dry-run   次に投稿する内容を表示するだけ
- *   node scripts/social-post.mjs             有効なSNSに、未投稿の記事を1本ずつ投稿
+ *   node scripts/social-post.mjs --threads   Threads に載せる完成した文を古い順のJSONで出力（Bufferの予約に使う）
+ *   node scripts/social-post.mjs --dry-run   X に次に投稿する内容を表示するだけ
+ *   node scripts/social-post.mjs             X が有効なら、未投稿の記事を1本投稿
  *
- * 投稿済みの記録は GitHub の Issue「SNS投稿の記録（自動）」に残す。
+ * X に投稿した記録は GitHub の Issue「SNS投稿の記録（自動）」に残す。
  */
 import { createHmac, randomBytes } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
@@ -53,7 +54,7 @@ export function compose(entry, post, url) {
   return {
     x: `${entry.x}${note}\n${url}`,
     xLength: xWeight(`${entry.x}${note}\n`) + X_URL_WEIGHT,
-    threads: `${entry.threads}${note}`,
+    threads: `${entry.threads}${note}\n${url}`, // 最初のリンクがプレビューになる
   };
 }
 
@@ -123,7 +124,7 @@ async function openLog() {
     if (!json) throw new Error(`Issue #${issue.number} の記録が読めません。二重投稿を防ぐため中止します`);
     return { number: issue.number, data: JSON.parse(json) };
   }
-  const data = { threads: {}, x: {} };
+  const data = { x: {} };
   const created = await github('/issues', 'POST', { title: LOG_TITLE, body: logBody(data) });
   return { number: created.number, data };
 }
@@ -175,73 +176,31 @@ async function postToX(item) {
   return res.data.id;
 }
 
-// ---- Threads ----
-
-const THREADS = 'https://graph.threads.com';
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-/** トークンは60日で切れるので毎回延長し、実際の期限を確かめて、近ければ警告する。 */
-async function keepThreadsTokenAlive(token) {
-  const t = encodeURIComponent(token);
-  try {
-    await call('Threads 延長', `${THREADS}/refresh_access_token?grant_type=th_refresh_token&access_token=${t}`);
-  } catch (e) {
-    console.log(`トークンの延長はできませんでした（発行から24時間以内なら正常です）: ${e.message}`);
-  }
-  try {
-    const { data } = await call('Threads 期限確認', `${THREADS}/v1.0/debug_token?access_token=${t}&input_token=${t}`);
-    const days = Math.floor((data.expires_at * 1000 - Date.now()) / 86400000);
-    console.log(`Threads のトークンの残り: ${days}日`);
-    if (days < 14) console.log(`::warning::Threads のトークンがあと${days}日で切れます。docs/SOCIAL.md の手順で更新してください`);
-  } catch (e) {
-    console.log(`::warning::Threads のトークンの期限を確認できませんでした: ${e.message}`);
-  }
-}
-
-async function postToThreads(item) {
-  const [token] = requireEnv('THREADS_ACCESS_TOKEN');
-  const api = (path, params) =>
-    call(`Threads ${path}`, `${THREADS}/v1.0/${path}`, {
-      method: 'POST',
-      body: new URLSearchParams({ ...params, access_token: token }),
-    });
-  const me = await call('Threads アカウント確認', `${THREADS}/v1.0/me?fields=id&access_token=${encodeURIComponent(token)}`);
-  const container = await api(`${me.id}/threads`, {
-    media_type: 'TEXT',
-    text: item.texts.threads,
-    link_attachment: item.url,
-    ...(item.topic && { topic_tag: item.topic }),
-  });
-  await sleep(30_000); // 公式の推奨。下書きの処理が終わるのを待つ
-  const published = await api(`${me.id}/threads_publish`, { creation_id: container.id });
-  return published.id;
-}
-
 // ---- 実行 ----
 
 const NETWORKS = {
-  threads: { label: 'Threads', enabled: process.env.SOCIAL_THREADS_ENABLED === 'true', post: postToThreads },
   x: { label: 'X', enabled: process.env.SOCIAL_X_ENABLED === 'true', post: postToX },
 };
+
+/** 公開済みの記事を古い順に並べる。 */
+function published(items) {
+  const today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10); // 日本時間
+  return items
+    .filter((i) => !i.post.draft && i.post.pubDate && i.post.pubDate <= today)
+    .sort((a, b) => a.post.pubDate.localeCompare(b.post.pubDate));
+}
 
 async function run(dryRun) {
   const { items, errors } = loadEntries();
   if (errors.length) throw new Error(errors.join('\n'));
-  const today = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10); // 日本時間
-  const ready = items
-    .filter((i) => !i.post.draft && i.post.pubDate && i.post.pubDate <= today)
-    .sort((a, b) => a.post.pubDate.localeCompare(b.post.pubDate));
+  const ready = published(items);
 
   if (!dryRun && !Object.values(NETWORKS).some((n) => n.enabled)) {
-    console.log('どちらのSNSも有効になっていないので、何もしませんでした。');
+    console.log('X が有効になっていないので、何もしませんでした。');
     return;
   }
   const log = process.env.GITHUB_TOKEN && !dryRun ? await openLog() : null;
   if (!dryRun && !log) throw new Error('GITHUB_TOKEN がないため投稿の記録ができません');
-
-  if (!dryRun && NETWORKS.threads.enabled && process.env.THREADS_ACCESS_TOKEN) {
-    await keepThreadsTokenAlive(process.env.THREADS_ACCESS_TOKEN);
-  }
 
   let failed = false;
   for (const [key, net] of Object.entries(NETWORKS)) {
@@ -253,7 +212,7 @@ async function run(dryRun) {
       continue;
     }
     if (dryRun) {
-      console.log(`\n--- ${net.label}: ${item.slug} ---\n${item.texts[key]}${key === 'threads' ? `\n[リンク] ${item.url}` : ''}`);
+      console.log(`\n--- ${net.label}: ${item.slug} ---\n${item.texts[key]}`);
       continue;
     }
     try {
@@ -286,6 +245,11 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
       process.exit(1);
     }
     console.log(`SNS紹介文 ${items.length}件: 問題ありません`);
+  } else if (process.argv.includes('--threads')) {
+    const { items, errors } = loadEntries();
+    if (errors.length) throw new Error(errors.join('\n'));
+    const out = published(items).map((i) => ({ slug: i.slug, url: i.url, topic: i.topic ?? '', text: i.texts.threads }));
+    console.log(JSON.stringify(out, null, 2));
   } else {
     await run(process.argv.includes('--dry-run'));
   }
