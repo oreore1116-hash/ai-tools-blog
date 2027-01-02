@@ -284,5 +284,16 @@
     "impressionPixel": "",
     "active": true,
     "note": "Immersive Translate公式アフィリエイト（Rewardful、2027-01-01登録）。報酬は紹介先の初回購入の20%（継続なし）、Cookie 365日、支払いはPayPal。紹介先は5%割引。"
+  },
+  {
+    "id": "shortclip",
+    "name": "ShortClip",
+    "vendor": "ShortClip",
+    "officialUrl": "https://www.shortclips.jp/",
+    "program": "direct",
+    "affiliateUrl": "https://www.shortclips.jp/?ref=jvrgh3ci7j",
+    "impressionPixel": "",
+    "active": true,
+    "note": "ShortClip公式アフィリエイト（2027-01-02承認）。報酬は20%・最長12か月。国内銀行振込、3,000円以上で支払い。PR表記必須、指名ワードでの広告出稿は禁止。長い動画からショート動画を自動生成するサービス。"
   }
 ]
